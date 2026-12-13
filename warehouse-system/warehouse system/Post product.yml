@@ -1,0 +1,16 @@
+info:
+  name: Post product
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8081/products
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
